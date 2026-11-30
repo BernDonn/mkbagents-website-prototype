@@ -2832,6 +2832,7 @@
       const dict = translations[lang] || {};
       document.documentElement.lang = lang;
       document.body.dataset.lang = lang;
+      document.querySelector('#vergelijking .comparison-scroll').setAttribute('aria-label', lang === 'en' ? dict['Platformvergelijking met Nod naast Hermes'] : 'Platformvergelijking met Nod naast Hermes');
       document.title = lang === 'en' ? dict['MKBagents, de Hermes AI-assistent voor MKB’ers'] : 'MKBagents, de Hermes AI-assistent voor MKB’ers';
       const meta = document.querySelector('meta[name="description"]');
       if(meta){
