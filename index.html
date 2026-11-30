@@ -507,6 +507,7 @@
     .comparison-table th,.comparison-table td{padding:14px 13px;border-bottom:1px solid rgba(222,213,196,.82);border-right:1px solid rgba(222,213,196,.58);vertical-align:top;background:rgba(255,250,241,.66)}
     .comparison-table th{position:sticky;top:0;background:#fffaf1;color:#172019;font-size:13px;text-align:left;font-weight:850;letter-spacing:-.01em;z-index:1}
     .comparison-table th:first-child,.comparison-table td:first-child{font-weight:850;color:#172019;background:#f0e6d6;min-width:170px}
+    .comparison-table th:nth-child(3),.comparison-table td:nth-child(3){min-width:180px}
     .comparison-table th:last-child,.comparison-table td:last-child{border-right:0}
     .comparison-table tr:last-child td{border-bottom:0}
     .comparison-table .positive{color:#163f2b;font-weight:850}
@@ -1701,19 +1702,20 @@
 
       <details class="top-panel compare-section" id="vergelijking">
         <summary class="top-panel-summary">
-          <span><span class="tag">Agent Platform</span><strong>Hermes, OpenClaw, ChatGPT Work, Claude Cowork en n8n/Zapier</strong></span>
+          <span><span class="tag">Agent Platform</span><strong>Hermes, Nod van n8n, OpenClaw, ChatGPT Work, Claude Cowork en n8n/Zapier</strong></span>
           <span class="expand-label">Klap uit</span>
         </summary>
         <div class="top-panel-body">
           <div class="comparison-wrap">
         <div class="eyebrow">Agent Platform</div>
-        <p class="lead">Een praktisch overzicht voor MKB’ers: Hermes als open-source assistentlaag met geheugen, skills en eigen modelroutes; OpenClaw als self-hosted agentroute; ChatGPT Work en Claude Cowork als sterke gesloten werkassistenten; n8n/Zapier als workflowautomatisering voor vaste processen.</p>
-        <div class="comparison-scroll" role="region" aria-label="Vergelijking tussen Hermes via MKBagents-route, OpenClaw, ChatGPT Work, Claude Cowork en n8n/Zapier">
+        <p class="lead">Een praktisch overzicht voor MKB’ers: Hermes als open-source assistentlaag met geheugen, skills en eigen modelroutes; Nod van n8n als persoonlijke assistent in vroege preview; OpenClaw als self-hosted agentroute; ChatGPT Work en Claude Cowork als gesloten werkassistenten; n8n/Zapier als workflowautomatisering voor vaste processen.</p>
+        <div class="comparison-scroll" role="region" aria-label="Platformvergelijking met Nod naast Hermes">
           <table class="comparison-table">
             <thead>
               <tr>
                 <th>Kriterium</th>
                 <th>Hermes<br><span class="muted">via MKBagents-route</span></th>
+                <th>Nod van n8n</th>
                 <th>OpenClaw<br><span class="muted">self-hosted</span></th>
                 <th>ChatGPT Work</th>
                 <th>Claude Cowork</th>
@@ -1724,6 +1726,7 @@
               <tr>
                 <td>Autonome agents</td>
                 <td><span class="positive">✓ Sterk: taken, tools, planning en geheugen</span></td>
+                <td>Persoonlijke assistent met eigen werkruimte, browser en geplande taken</td>
                 <td><span class="positive">✓ Sterk als je zelf wilt hosten en beheren</span></td>
                 <td><span class="mixed">~ Sterke werkassistent binnen ChatGPT-workspace</span></td>
                 <td><span class="mixed">~ Taken delegeren via Claude Cowork, binnen Claude</span></td>
@@ -1732,6 +1735,7 @@
               <tr>
                 <td>Zelflerend / learning loop</td>
                 <td><span class="positive">✓ Skills en geheugen groeien mee met gebruik</span></td>
+                <td>Geheugen op basis van je eigen berichten en toegevoegde notities</td>
                 <td><span class="mixed">~ Mogelijk, maar vraagt eigen inrichting</span></td>
                 <td><span class="mixed">~ Projecten, GPTs en geheugen, geen open skill-loop</span></td>
                 <td><span class="mixed">~ Taken en context, maar geen eigen open leerlaag</span></td>
@@ -1740,6 +1744,7 @@
               <tr>
                 <td>Datasoevereiniteit / AVG</td>
                 <td><span class="positive">✓ VPS, eigen Mac of hybride route mogelijk</span></td>
+                <td>Lokaal of op eigen server; modellen en gekoppelde diensten verwerken ook gegevens</td>
                 <td><span class="positive">✓ Self-hosting en eigen infrastructuur mogelijk</span></td>
                 <td><span class="mixed">~ Business-cloud met beheer, data blijft in platform</span></td>
                 <td><span class="mixed">~ Claude-cloud met connectors en beheerafspraken</span></td>
@@ -1748,6 +1753,7 @@
               <tr>
                 <td>Open source / controle</td>
                 <td><span class="positive">✓ Open-source agentlaag, modellen wisselbaar</span></td>
+                <td>Eigen hosting en modelkeuze; gebruiksvoorwaarden afzonderlijk beoordelen</td>
                 <td><span class="positive">✓ Open/self-hosted route met veel controle</span></td>
                 <td><span class="negative">✗ Gesloten platform</span></td>
                 <td><span class="negative">✗ Gesloten platform</span></td>
@@ -1756,6 +1762,7 @@
               <tr>
                 <td>Business-integraties</td>
                 <td><span class="positive">✓ Mail, agenda, WhatsApp, Slack, n8n en API’s</span></td>
+                <td>Gekoppelde apps, waaronder Gmail, Calendar, Slack en Notion</td>
                 <td><span class="mixed">~ Via tools, API’s en eigen configuratie</span></td>
                 <td><span class="positive">✓ Connectors, GPTs, bestanden en API-routes</span></td>
                 <td><span class="positive">✓ Connectors, documenten, sheets en taken</span></td>
@@ -1764,6 +1771,7 @@
               <tr>
                 <td>Implementatietijd</td>
                 <td><span class="positive">✓ Snel starten met één afgebakende workflow</span></td>
+                <td>Vroege preview; inrichting en geschiktheid eerst beproeven</td>
                 <td><span class="mixed">~ Sneller dan maatwerk, maar meer technisch beheer</span></td>
                 <td><span class="positive">✓ Snel als je vooral binnen ChatGPT werkt</span></td>
                 <td><span class="positive">✓ Snel voor analyse, documenten en gedelegeerde taken</span></td>
@@ -1772,6 +1780,7 @@
               <tr>
                 <td>Custom skills / AI-diepte</td>
                 <td><span class="positive">✓ Sterk: skills, tools, geheugen en MoA</span></td>
+                <td>Taken via chat, tools en een eigen Linux-werkruimte</td>
                 <td><span class="positive">✓ Sterk, mits goed ingericht en onderhouden</span></td>
                 <td><span class="mixed">~ Sterke modellen, maar binnen platformgrenzen</span></td>
                 <td><span class="mixed">~ Sterk in lange taken, analyse en documenten</span></td>
@@ -1780,6 +1789,7 @@
               <tr>
                 <td>Kosten / TCO</td>
                 <td><span class="positive">€–€€ afhankelijk van hosting en modelkeuze</span></td>
+                <td>Modelgebruik, hosting en koppelingen apart beoordelen; geen MKBagents-tarief vastgesteld</td>
                 <td><span class="mixed">€ lage licentie, wel eigen beheer en onderhoud</span></td>
                 <td><span class="mixed">€€ per-seat/workspace, plus platformafhankelijkheid</span></td>
                 <td><span class="mixed">€€ per-seat/cloudroute, plus platformafhankelijkheid</span></td>
@@ -1788,6 +1798,7 @@
               <tr>
                 <td>Vendor lock-in</td>
                 <td><span class="positive">✓ Laag: hosting, modellen en kanalen wisselbaar</span></td>
+                <td>Modelprovider en hosting te kiezen; koppelingen houden eigen afhankelijkheden</td>
                 <td><span class="positive">✓ Laag bij eigen beheer</span></td>
                 <td><span class="negative">✗ Sterk afhankelijk van OpenAI-workspace</span></td>
                 <td><span class="negative">✗ Sterk afhankelijk van Claude-workspace</span></td>
@@ -1796,7 +1807,8 @@
             </tbody>
           </table>
         </div>
-            <div class="comparison-note"><strong>MKBagents-conclusie:</strong><p class="muted">Kies Hermes via de MKBagents-route als je een eigen agentlaag wilt met geheugen, skills, planning, kanalen en modelkeuze. OpenClaw is interessant wanneer self-hosting en technisch beheer centraal staan. ChatGPT Work en Claude Cowork zijn sterke werkassistenten binnen hun eigen gesloten workspace. n8n/Zapier zijn ideaal voor voorspelbare procesautomatisering, maar vervangen niet vanzelf een agentlaag met context en geheugen.</p></div>
+            <div class="comparison-note"><strong>Nod: kunnen volgen wat er gebeurt</strong><p class="muted">Volgens de Nod-documentatie laat het gebruiksoverzicht bij een actie zien op welke opdracht de toestemming is gebaseerd. Dat helpt je terug te volgen wat de assistent doet. De toestemmingscontrole gebruikt ook AI en kan zich vergissen; dit is geen garantie dat iedere actie juist is.</p><p class="muted">Nod is bedoeld voor één persoon en is nog een vroege preview. Het is niet hetzelfde als n8n-workflows met vooraf ingerichte processtappen. Bij beide kijk je naar de taak, de benodigde controle en de gegevensroutes. Lokaal draaien betekent niet dat alle gegevens lokaal blijven. Bij nieuwe Nod-gebruikers staat het delen van gebruiksgegevens standaard aan; gespreksdeling staat standaard uit.</p></div>
+            <div class="comparison-note"><strong>MKBagents-conclusie:</strong><p class="muted">Kies op basis van je werk en de controle die je nodig hebt. Hermes biedt een eigen agentlaag met geheugen, skills, planning, kanalen en modelkeuze. Nod is een persoonlijke-assistentalternatief om te beproeven, met zicht op de opdracht achter een actie. OpenClaw is een self-hosted agentroute. ChatGPT Work en Claude Cowork werken binnen hun eigen workspace. n8n/Zapier zijn gericht op procesautomatisering. Het bestaande Hermes-aanbod geldt niet automatisch voor Nod.</p></div>
           </div>
         </div>
       </details>
@@ -2320,9 +2332,9 @@
 
         "Agent Platform": "Agent Platform",
         "Sluit": "Close",
-        "Hermes, OpenClaw, ChatGPT Work, Claude Cowork en n8n/Zapier": "Hermes, OpenClaw, ChatGPT Work, Claude Cowork and n8n/Zapier",
-        "Een praktisch overzicht voor MKB’ers: Hermes als open-source assistentlaag met geheugen, skills en eigen modelroutes; OpenClaw als self-hosted agentroute; ChatGPT Work en Claude Cowork als sterke gesloten werkassistenten; n8n/Zapier als workflowautomatisering voor vaste processen.": "A practical overview for SMEs: Hermes as an open-source assistant layer with memory, skills and own model routes; OpenClaw as a self-hosted agent route; ChatGPT Work and Claude Cowork as strong closed work assistants; n8n/Zapier as workflow automation for fixed processes.",
-        "Vergelijking tussen Hermes via MKBagents-route, OpenClaw, ChatGPT Work, Claude Cowork en n8n/Zapier": "Comparison between Hermes via MKBagents-route, OpenClaw, ChatGPT Work, Claude Cowork and n8n/Zapier",
+        "Hermes, Nod van n8n, OpenClaw, ChatGPT Work, Claude Cowork en n8n/Zapier": "Hermes, Nod by n8n, OpenClaw, ChatGPT Work, Claude Cowork and n8n/Zapier",
+        "Een praktisch overzicht voor MKB’ers: Hermes als open-source assistentlaag met geheugen, skills en eigen modelroutes; Nod van n8n als persoonlijke assistent in vroege preview; OpenClaw als self-hosted agentroute; ChatGPT Work en Claude Cowork als gesloten werkassistenten; n8n/Zapier als workflowautomatisering voor vaste processen.": "A practical overview for SMEs: Hermes as an open-source assistant layer with memory, skills and own model routes; Nod by n8n as a personal assistant in early preview; OpenClaw as a self-hosted agent route; ChatGPT Work and Claude Cowork as closed work assistants; n8n/Zapier as workflow automation for fixed processes.",
+        "Platformvergelijking met Nod naast Hermes": "Platform comparison with Nod alongside Hermes",
         "Kriterium": "Criterion",
         "via MKBagents-route": "via MKBagents-route",
         "self-hosted": "self-hosted",
@@ -2383,7 +2395,20 @@
         "✗ Sterk afhankelijk van Claude-workspace": "✗ Strongly dependent on the Claude workspace",
         "~ Afhankelijk van workflowplatform en app-koppelingen": "~ Depends on workflow platform and app integrations",
         "MKBagents-conclusie:": "MKBagents conclusion:",
-        "Kies Hermes via de MKBagents-route als je een eigen agentlaag wilt met geheugen, skills, planning, kanalen en modelkeuze. OpenClaw is interessant wanneer self-hosting en technisch beheer centraal staan. ChatGPT Work en Claude Cowork zijn sterke werkassistenten binnen hun eigen gesloten workspace. n8n/Zapier zijn ideaal voor voorspelbare procesautomatisering, maar vervangen niet vanzelf een agentlaag met context en geheugen.": "Choose Hermes via the MKBagents-route if you want your own agent layer with memory, skills, scheduling, channels and model choice. OpenClaw is interesting when self-hosting and technical management are central. ChatGPT Work and Claude Cowork are strong work assistants inside their own closed workspaces. n8n/Zapier are ideal for predictable process automation, but do not automatically replace an agent layer with context and memory.",
+        "Nod van n8n": "Nod by n8n",
+        "Persoonlijke assistent met eigen werkruimte, browser en geplande taken": "Personal assistant with its own workspace, browser and scheduled tasks",
+        "Geheugen op basis van je eigen berichten en toegevoegde notities": "Memory based on your own messages and added notes",
+        "Lokaal of op eigen server; modellen en gekoppelde diensten verwerken ook gegevens": "Locally or on your own server; models and connected services also process data",
+        "Eigen hosting en modelkeuze; gebruiksvoorwaarden afzonderlijk beoordelen": "Own hosting and model choice; assess the terms of use separately",
+        "Gekoppelde apps, waaronder Gmail, Calendar, Slack en Notion": "Connected apps, including Gmail, Calendar, Slack and Notion",
+        "Vroege preview; inrichting en geschiktheid eerst beproeven": "Early preview; test setup and suitability first",
+        "Taken via chat, tools en een eigen Linux-werkruimte": "Tasks through chat, tools and its own Linux workspace",
+        "Modelgebruik, hosting en koppelingen apart beoordelen; geen MKBagents-tarief vastgesteld": "Assess model usage, hosting and integrations separately; no MKBagents rate established",
+        "Modelprovider en hosting te kiezen; koppelingen houden eigen afhankelijkheden": "Choice of model provider and hosting; integrations retain their own dependencies",
+        "Nod: kunnen volgen wat er gebeurt": "Nod: following what happens",
+        "Volgens de Nod-documentatie laat het gebruiksoverzicht bij een actie zien op welke opdracht de toestemming is gebaseerd. Dat helpt je terug te volgen wat de assistent doet. De toestemmingscontrole gebruikt ook AI en kan zich vergissen; dit is geen garantie dat iedere actie juist is.": "According to the Nod documentation, the usage overview shows which instruction provides the permission for an action. This helps you trace what the assistant does. The permission check also uses AI and can make mistakes; this is no guarantee that every action is correct.",
+        "Nod is bedoeld voor één persoon en is nog een vroege preview. Het is niet hetzelfde als n8n-workflows met vooraf ingerichte processtappen. Bij beide kijk je naar de taak, de benodigde controle en de gegevensroutes. Lokaal draaien betekent niet dat alle gegevens lokaal blijven. Bij nieuwe Nod-gebruikers staat het delen van gebruiksgegevens standaard aan; gespreksdeling staat standaard uit.": "Nod is intended for one person and is still an early preview. It is not the same as n8n workflows with preconfigured process steps. For both, consider the task, the control needed and the data routes. Running locally does not mean all data stays local. For new Nod users, usage data sharing is on by default; conversation sharing is off by default.",
+        "Kies op basis van je werk en de controle die je nodig hebt. Hermes biedt een eigen agentlaag met geheugen, skills, planning, kanalen en modelkeuze. Nod is een persoonlijke-assistentalternatief om te beproeven, met zicht op de opdracht achter een actie. OpenClaw is een self-hosted agentroute. ChatGPT Work en Claude Cowork werken binnen hun eigen workspace. n8n/Zapier zijn gericht op procesautomatisering. Het bestaande Hermes-aanbod geldt niet automatisch voor Nod.": "Choose based on your work and the control you need. Hermes offers your own agent layer with memory, skills, planning, channels and model choice. Nod is a personal assistant alternative to try out, with insight into the instruction behind an action. OpenClaw is a self-hosted agent route. ChatGPT Work and Claude Cowork work within their own workspace. n8n/Zapier focus on process automation. The existing Hermes offer does not automatically apply to Nod.",
         "Je agent bereikbaar via": "Your agent available via",
         "Fotorealistische iPhone met bewegende MKBagents briefing": "Photorealistic iPhone with moving MKBagents briefing",
         "MKBagents Hermes video over open-source agentlaag": "MKBagents Hermes video about the open-source agent layer",
