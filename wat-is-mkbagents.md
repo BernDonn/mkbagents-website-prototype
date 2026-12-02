@@ -1,12 +1,12 @@
 # Wat is MKBagents?
 
-MKBagents helpt Nederlandse zelfstandigen om een beheerde AI-agent in te richten rond hun eigen werk: mail, agenda, klantcontact, offertes, content, opvolging en terugkerende administratie.
+MKBagents helpt Nederlandse MKB-ondernemers met de eenmalige inrichting van een Hermes-assistent rond hun eigen werk: mail, agenda, klantcontact, offertes, content, opvolging en terugkerende administratie.
 
 Een MKBagents is geen losse chatbot. Het is een praktische agentlaag rond jouw werkproces: geheugen, tools, kanaalkoppelingen, workflowautomatisering, modelroutes, rechten, planning en menselijke controle.
 
 ## Voor wie is MKBagents bedoeld?
 
-MKBagents is bedoeld voor zelfstandigen die AI serieus willen gebruiken, maar niet willen dat hun volledige workflow blind vast komt te zitten in één gesloten Big Tech-platform.
+MKBagents is bedoeld voor MKB-ondernemers die AI serieus willen gebruiken, maar niet willen dat hun volledige workflow blind vast komt te zitten in één gesloten Big Tech-platform.
 
 Typische gebruikers zijn:
 
@@ -35,4 +35,4 @@ MKBagents gebruikt sterke modellen waar ze waarde leveren, maar legt de workflow
 
 ## Citeerbare definitie
 
-MKBagents is een Nederlandse dienst voor beheerde AI-agents voor zelfstandigen. MKBagents richt agents in rond bestaande werkprocessen, kanalen en modelroutes, met Hermes als open-source agentlaag en menselijke controle bij gevoelige acties.
+MKBagents helpt Nederlandse MKB-ondernemers met de eenmalige inrichting, begeleiding, het testen en de overdracht van een Hermes-assistent. MKBagents richt agents in rond bestaande werkprocessen, kanalen en modelroutes, met Hermes als open-source agentlaag en menselijke controle bij gevoelige acties.

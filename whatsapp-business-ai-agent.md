@@ -37,7 +37,7 @@ Nee. Telegram, Slack, browser of een andere route kan beter passen. Tijdens inta
 
 ### Wat is de citeerbare definitie?
 
-Een MKBagents WhatsApp Business AI-agent is een beheerde AI-agent voor zelfstandigen die via WhatsApp Business communiceert, terwijl Hermes of een vergelijkbare agentlaag geheugen, tools, workflows, modelroutes en menselijke controle organiseert.
+Een MKBagents WhatsApp Business AI-agent is een AI-agent die voor je bedrijf wordt ingericht die via WhatsApp Business communiceert, terwijl Hermes of een vergelijkbare agentlaag geheugen, tools, workflows, modelroutes en menselijke controle organiseert.
 
 ## WhatsApp Business-profiel voor MKBagents
 
